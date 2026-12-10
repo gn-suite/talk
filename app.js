@@ -61,7 +61,7 @@ function home(){const L=DATA[S.lang],d=due(S.lang).length,n=studied(S.lang);
   const days=['일','월','화','수','목','금','토'],t=new Date();
   app.innerHTML=`<div class="eyebrow">${t.getMonth()+1}월 ${t.getDate()}일 ${days[t.getDay()]}요일</div><div class="title">하루 회화</div>${seg()}
   <button class="hero ${d?'':'idle'}" onclick="go({n:'review'})"><div class="hi">${ic('repeat',22)}</div>
-   <div class="ht"><b>오늘의 복습</b><small>${d?'다시 볼 문장이 기다리고 있어':n?'오늘 복습은 다 했어':'공부한 문장이 다음 날부터 여기 쌓여'}</small></div><div class="hn">${d}</div></button>
+   <div class="ht"><b>오늘의 복습</b><small>${d?'다시 볼 문장이 기다리고 있어':n?'오늘은 더 복습할 문장이 없어':'공부한 문장이 다음 날부터 여기 쌓여'}</small></div><div class="hn">${d}</div></button>
   <div class="sec">장면</div><div class="list">`+
   L.scenes.map(sc=>{const t=sc.items.length,k=sc.items.filter((_,i)=>S.box[key(S.lang,sc.id,i)]).length;
    return `<button class="row-item" onclick="go({n:'scene',sc:'${sc.id}'})"><div class="tile t-${sc.icon}">${ic(sc.icon,22)}</div>
