@@ -8,8 +8,8 @@ en:{name:'영어',tts:'en-US',scenes:[
 {t:'What are you doing?',p:'왓 아 유 두잉?',k:'뭐 하고 있어?'},
 {t:'Can you help me?',p:'캔 유 헬프 미?',k:'도와줄 수 있어요?'},
 {t:'I like it.',p:'아이 라이크 잇.',k:'그거 마음에 들어요.'},
-{t:'I don\'t understand.',p:'아이 돈트 언더스탠드.',k:'이해가 안 돼요.'},
-{t:'Say it again, please.',p:'세이 잇 어겐, 플리즈.',k:'다시 말해 주세요.'},
+{t:'I don\'t understand.',p:'아이 돈 언더스탠드.',k:'이해가 안 돼요.'},
+{t:'Could you say that again?',p:'쿠쥬 세이 댓 어겐?',k:'다시 말해 주실래요?'},
 {t:'See you tomorrow.',p:'씨 유 터모로우.',k:'내일 봐요.'}]},
 {id:'work',name:'일',icon:'💼',items:[
 {t:'Good morning, everyone.',p:'굿 모닝, 에브리원.',k:'모두 좋은 아침이에요.'},
