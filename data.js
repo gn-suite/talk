@@ -1,7 +1,7 @@
 // t=문장, r=읽기(일본어 가나), p=한글 발음, k=뜻
 const DATA={
 en:{name:'영어',tts:'en-US',scenes:[
-{id:'daily',name:'일상',icon:'☀️',items:[
+{id:'daily',name:'일상',icon:'sun',items:[
 {t:'How are you?',p:'하우 아 유?',k:'어떻게 지내?'},
 {t:"I'm fine, thank you.",p:'아임 파인, 땡큐.',k:'잘 지내요, 고마워요.'},
 {t:'Nice to meet you.',p:'나이스 투 밋 유.',k:'만나서 반가워요.'},
@@ -11,7 +11,7 @@ en:{name:'영어',tts:'en-US',scenes:[
 {t:'I don\'t understand.',p:'아이 돈 언더스탠드.',k:'이해가 안 돼요.'},
 {t:'Could you say that again?',p:'쿠쥬 세이 댓 어겐?',k:'다시 말해 주실래요?'},
 {t:'See you tomorrow.',p:'씨 유 터모로우.',k:'내일 봐요.'}]},
-{id:'work',name:'일',icon:'💼',items:[
+{id:'work',name:'일',icon:'briefcase',items:[
 {t:'Good morning, everyone.',p:'굿 모닝, 에브리원.',k:'모두 좋은 아침이에요.'},
 {t:'Do you have a minute?',p:'두 유 해브 어 미닛?',k:'잠깐 시간 돼요?'},
 {t:'I will send it today.',p:'아이 윌 센드 잇 투데이.',k:'오늘 보낼게요.'},
@@ -20,7 +20,7 @@ en:{name:'영어',tts:'en-US',scenes:[
 {t:"I'm sorry for the delay.",p:'아임 쏘리 포 더 딜레이.',k:'늦어서 죄송해요.'},
 {t:'Let\'s have a meeting.',p:'렛츠 해브 어 미팅.',k:'회의합시다.'},
 {t:'That sounds good.',p:'댓 사운즈 굿.',k:'좋은 것 같아요.'}]},
-{id:'travel',name:'여행',icon:'✈️',items:[
+{id:'travel',name:'여행',icon:'plane',items:[
 {t:'Where is the bathroom?',p:'웨어 이즈 더 배스룸?',k:'화장실이 어디예요?'},
 {t:'How much is this?',p:'하우 머치 이즈 디스?',k:'이거 얼마예요?'},
 {t:"I'd like a coffee, please.",p:'아이드 라이크 어 커피, 플리즈.',k:'커피 한 잔 주세요.'},
@@ -31,7 +31,7 @@ en:{name:'영어',tts:'en-US',scenes:[
 {t:'Can you take a picture?',p:'캔 유 테이크 어 픽처?',k:'사진 찍어 주실래요?'},
 {t:'Where are you from?',p:'웨어 아 유 프럼?',k:'어디서 오셨어요?'}]}]},
 ja:{name:'일본어',tts:'ja-JP',scenes:[
-{id:'daily',name:'일상',icon:'☀️',items:[
+{id:'daily',name:'일상',icon:'sun',items:[
 {t:'こんにちは。',r:'こんにちは',p:'콘니치와',k:'안녕하세요.'},
 {t:'ありがとうございます。',r:'ありがとうございます',p:'아리가토- 고자이마스',k:'감사합니다.'},
 {t:'すみません。',r:'すみません',p:'스미마셍',k:'실례합니다 / 죄송해요.'},
@@ -40,7 +40,7 @@ ja:{name:'일본어',tts:'ja-JP',scenes:[
 {t:'わかりません。',r:'わかりません',p:'와카리마셍',k:'모르겠어요.'},
 {t:'もう一度お願いします。',r:'もういちどおねがいします',p:'모- 이치도 오네가이시마스',k:'한 번 더 부탁해요.'},
 {t:'また明日。',r:'またあした',p:'마타 아시타',k:'내일 봐요.'}]},
-{id:'work',name:'일',icon:'💼',items:[
+{id:'work',name:'일',icon:'briefcase',items:[
 {t:'おはようございます。',r:'おはようございます',p:'오하요- 고자이마스',k:'좋은 아침입니다.'},
 {t:'お疲れ様です。',r:'おつかれさまです',p:'오츠카레사마데스',k:'수고하셨습니다.'},
 {t:'よろしくお願いします。',r:'よろしくおねがいします',p:'요로시쿠 오네가이시마스',k:'잘 부탁드립니다.'},
@@ -48,7 +48,7 @@ ja:{name:'일본어',tts:'ja-JP',scenes:[
 {t:'確認します。',r:'かくにんします',p:'카쿠닌시마스',k:'확인하겠습니다.'},
 {t:'遅れてすみません。',r:'おくれてすみません',p:'오쿠레테 스미마셍',k:'늦어서 죄송합니다.'},
 {t:'今日送ります。',r:'きょうおくります',p:'쿄- 오쿠리마스',k:'오늘 보내겠습니다.'}]},
-{id:'travel',name:'여행',icon:'✈️',items:[
+{id:'travel',name:'여행',icon:'plane',items:[
 {t:'トイレはどこですか？',r:'トイレはどこですか',p:'토이레와 도코데스카?',k:'화장실이 어디예요?'},
 {t:'いくらですか？',r:'いくらですか',p:'이쿠라 데스카?',k:'얼마예요?'},
 {t:'これをください。',r:'これをください',p:'코레오 쿠다사이',k:'이걸 주세요.'},
