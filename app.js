@@ -6,7 +6,7 @@ const today=()=>Math.floor(Date.now()/864e5);
 const key=(l,sc,i)=>l+'/'+sc+'/'+i;
 let view={n:'home'};
 function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
-function speak(text,lang,rate=.85){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
+function speak(text,lang,rate=.85){if(!window.speechSynthesis){alert('이 브라우저는 소리 재생(TTS)을 지원하지 않아. 크롬으로 열어 줘.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
   const v=speechSynthesis.getVoices().find(v=>v.lang.replace('_','-')===lang);if(v)u.voice=v;speechSynthesis.speak(u)}
 function norm(s,ja){return s.toLowerCase().replace(ja?/[\s。、！？!?.,'’\-]/g:/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
 function sim(a,b){if(!a&&!b)return 1;const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);
@@ -58,4 +58,4 @@ function rate(good){mark(cur.k,good);const list=view.list;
 function review(){const l=due(S.lang);if(!l.length){app.innerHTML=head()+`<button class="back" onclick="view={n:'home'};render()">‹ 처음</button><div class="card"><div class="big">오늘 복습 끝! 🎉</div><p class="sub">공부한 문장은 헷갈리면 내일, 알면 며칠 뒤에 다시 나와.</p></div>`;return}
   view={n:'study',sc:l[0].sc.id,i:l[0].i,list:l,pos:0,hide:true};render()}
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
-speechSynthesis.onvoiceschanged=()=>{};render();
+if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{};render();
